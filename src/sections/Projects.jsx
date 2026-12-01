@@ -12,15 +12,15 @@ const projects = [
   //   link: "#",
   //   github: "#",
   // },
-  // {
-  //   title: "Task Manager",
-  //   description:
-  //     "Aplicação para gerenciar tarefas, definir prioridades e acompanhar o progresso das atividades diárias.",
-  //   image: "/projects/project2.png",
-  //   tags: ["React", "JavaScript", "CSS"],
-  //   link: "#",
-  //   github: "#",
-  // },
+  {
+    title: "FIX UP",
+    description:
+      "Projeto desenvolvido para a competição Empreenda do Senac, conquistando o 2º lugar na 19ª edição, com uma plataforma que conecta clientes a profissionais de manutenção residencial com mais confiança e transparência.",
+    image: "/projects/project2.png",
+    tags: ["HTML", "CSS", "JavaScript"],
+    link: "https://laurabarret0.github.io/Fixup/",
+    github: "https://github.com/LauraBarret0/Fixup",
+  },
   {
     title: "Portfólio Pessoal",
     description:
